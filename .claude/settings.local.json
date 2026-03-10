@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xargs sed -i '' 's/drios\\\\\\\\daisyui/iguazoft\\\\\\\\daisyui/g; s/drios\\\\/daisyui/iguazoft\\\\/daisyui/g')"
+    ]
+  }
+}
